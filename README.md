@@ -12,6 +12,7 @@ The project is written using gRPC in a virtual environment.
 Inside the project, there is a proto file, a file_manager script, and a main script. In the communication directory, you will find server and client files.
 
 # Requirements
+
 To run the project, you need the following requirements:
 -Install gRPC and add the necessary tools to run it on your local machine.
 -Compile the proto file.
